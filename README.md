@@ -1,4 +1,5 @@
 # 💫 About Me:
+Hi.im Sharan N
 🎓 Diploma passed out Computer Science Student specializing in Artificial Intelligence<br><br>🔭 Building **AgrIAI**, an AI-powered crop disease detection and smart farming platform<br><br>🌱 Learning **Machine Learning, Deep Learning, Data Science, *<br><br>💡 Interested in **Artificial Intelligence, and Software Development**<br><br>👯 Open to collaborating on **AI/ML Research, Open Source, and Innovative Tech Projects**<br><br>💬 Ask me about **Python, Machine Learning, Pandas, NumPy, Scikit-Learn, and AI Development**<br><br>🎯 Goal: **Become a Ai engineer and build impactful AI solutions**<br><br>⚡ Fun Fact: I enjoy turning complex AI ideas into practical real-world applications.
 
 
